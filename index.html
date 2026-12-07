@@ -1,79 +1,47 @@
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio de Nathanaël RAKOTONDRAHASY, Développeur Web.">
   <title>Nathanaël RAKOTONDRAHASY — Portfolio</title>
-  
-  <!-- Intégration de Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Tes fichiers existants conservés -->
   <link rel="stylesheet" href="portfolio.css">
   <script src="portfolio.js" defer></script>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased">
+<body>
 
-  <!-- Header fixe avec flou d'arrière-plan -->
-  <header class="site-header sticky top-0 z-50 w-full bg-white/85 backdrop-blur-md border-b border-slate-200/80 transition-all">
-    <nav class="navigation max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Navigation principale">
-      
-      <!-- Logo -->
-      <a class="logo flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg" href="#accueil">
-        <img src="img/logo.png" alt="Nathanaël RAKOTONDRAHASY" class="h-10 w-auto object-contain transition-transform duration-200 hover:scale-105">
+  <header class="site-header">
+    <nav class="navigation" aria-label="Navigation principale">
+
+      <a class="logo" href="#accueil">
+        <img src="img/logo.png" alt="Nathanaël RAKOTONDRAHASY">
       </a>
 
-      <!-- Bouton Menu Mobile (Burger) -->
-      <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:text-indigo-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-controls="mobile-menu" aria-expanded="false" aria-label="Ouvrir le menu">
-        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-        </svg>
-      </button>
+      <button id="mobile-menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
 
-      <!-- Navigation Desktop -->
-      <ul class="nav-links hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-        <li>
-          <a href="#projets" class="relative py-2 hover:text-indigo-600 transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-indigo-600 hover:after:w-full after:transition-all after:duration-300">
-            Projets
-          </a>
-        </li>
-        <li>
-          <a href="#apropos" class="relative py-2 hover:text-indigo-600 transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-indigo-600 hover:after:w-full after:transition-all after:duration-300">
-            À propos
-          </a>
-        </li>
-        <li>
-          <a href="#contact" class="px-4 py-2.5 rounded-full bg-slate-900 text-white hover:bg-indigo-600 transition-colors duration-200 shadow-sm">
-            Contact
-          </a>
-        </li>
+      <ul class="nav-links">
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
-    <!-- Menu Déroulant Mobile -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
-      <a href="#projets" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:text-indigo-600 hover:bg-slate-50 transition-colors">
-        Projets
-      </a>
-      <a href="#apropos" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:text-indigo-600 hover:bg-slate-50 transition-colors">
-        À propos
-      </a>
-      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-indigo-600 bg-indigo-50/70 hover:bg-indigo-100 transition-colors">
-        Contact
-      </a>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a class="mobile-link" href="#projets">Projets</a>
+      <a class="mobile-link" href="#apropos">À propos</a>
+      <a class="mobile-link" href="#contact">Contact</a>
     </div>
   </header>
 
   <main>
-    <section class="hero scroll-mt-24" id="accueil">
+    <section class="hero" id="accueil">
       <p>Bonjour, je suis</p>
       <h1>Nathanaël<br> RAKOTONDRAHASY, <br><span>Développeur, Intégrateur, Designer Web</span></h1>
       <p>Je conçois des expériences web qui allie design, fonctionnalité et simplicité.</p>
       <a class="button" href="#projets">Découvrir mes projets</a>
     </section>
 
-    <section class="section scroll-mt-24" id="projets">
+    <section class="section" id="projets">
       <h2>Mes projets</h2>
       <p>Découvrez quelques-unes de mes réalisations et projets en cours. De nouvelles créations viendront bientôt enrichir ce portfolio : maquettes UI/UX sur Figma, développement de mon portfolio interactif en JavaScript et conception d'une application mobile. Ce portfolio continuera d'évoluer au fil de mes nouvelles expériences et réalisations.</p>
       <div class="image-intro">
@@ -83,7 +51,7 @@
       </div>
     </section>
 
-    <section class="section project-details scroll-mt-24" id="uxui">
+    <section class="section project-details" id="uxui">
       <fieldset class="video-project">
         <h2>HTML / CSS</h2>
         <p>Conception et intégration d'un formulaire en HTML et CSS dans le cadre d'un projet académique, avec mise en page utilisant Flexbox et CSS Grid, et personnalisation des styles.</p>
@@ -91,6 +59,7 @@
           <source src="Vid/formulaire_scroll.mp4" type="video/mp4">
         </video>
       </fieldset>
+
       <fieldset class="wireframe">
         <h2>Wireframe</h2>
         <p>Conception d'un wireframe sur Figma pour un site web WordPress, avec définition de la structure des pages et organisation des contenus.</p>
@@ -98,6 +67,7 @@
           <button class="image-open image-open--wide" type="button" aria-label="Agrandir l’aperçu du projet wireframe"><img src="img/Desktop - 1 (1).jpg" alt="Aperçu du projet wireframe"></button>
         </div>
       </fieldset>
+
       <fieldset>
         <h2>UI</h2>
         <p>Conception d'une maquette UI/UX pour un site web de VTC, avec création de l'interface et organisation des différents éléments de navigation.</p>
@@ -108,6 +78,7 @@
           <button class="image-open" type="button" aria-label="Agrandir l’aperçu du projet UX/UI 4"><img src="img/P1Frame_4.png" alt="Aperçu du projet UX/UI 4"></button>
         </div>
       </fieldset>
+
       <fieldset class="ux-mapping">
         <h2>UX</h2>
         <p>Analyse d'un site web existant afin d'identifier les problèmes d'ergonomie et de navigation, puis proposer des axes d'amélioration pour optimiser le parcours utilisateur et l'expérience UX.</p>
@@ -117,14 +88,14 @@
       </fieldset>
     </section>
 
-    <section class="section about scroll-mt-24" id="apropos">
+    <section class="section about" id="apropos">
       <h2>À propos</h2>
       <p>Étudiant en Licence Professionnelle Métiers du Numérique, parcours Intégration et Webdesign à l'EiSINe, je développe des compétences en conception d'interfaces UX/UI, intégration web.</p>
       <p>Mon approche : transformer les idées et les besoins en expériences numériques intuitives, cohérentes et efficaces.</p>
       <p>Actuellement à la recherche d'un stage de 3 mois minimum à partir de mars 2027.</p>
     </section>
 
-    <section class="section contact scroll-mt-24" id="contact">
+    <section class="section contact" id="contact">
       <h2>Me contacter</h2>
       <p>Vous avez un projet ou une question ? Écrivez-moi.</p>
       <a class="linkedin-link" href="https://www.linkedin.com/in/nathana%C3%ABl-rakotondrahasy-5418a5265/" aria-label="LinkedIn">
@@ -151,4 +122,3 @@
   </dialog>
 </body>
 </html>
-
