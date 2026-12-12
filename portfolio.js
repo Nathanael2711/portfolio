@@ -25,6 +25,9 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
   });
 }
 
+const wordpressVideo = document.querySelector("#wordpress-video");
+wordpressVideo.playbackRate = 2;
+
 const imageViewer = document.querySelector("#image-viewer");
 const viewerStage = imageViewer.querySelector(".viewer-stage");
 const viewerImage = imageViewer.querySelector(".viewer-image");
